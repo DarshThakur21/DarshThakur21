@@ -19,21 +19,21 @@
 <text x="43" y="146" font-size="14" font-weight="500" text-anchor="start" fill="#f6f7ff">Jupyter Notebook</text>
 <text x="331" y="146" font-size="14" font-weight="600" text-anchor="end" fill="#f3f4ff">2</text>
 <text x="406" y="146" font-size="14" font-weight="500" text-anchor="end" fill="#b2bbd2">5.9%</text>
-<rect x="363" y="54" width="20" height="16" rx="2" fill="#67baff"/>
+<rect x="363" y="54" width="9" height="16" rx="2" fill="#67baff"/>
 <rect x="22" y="160" width="10" height="10" rx="2" fill="#67baff"/>
-<text x="43" y="170" font-size="14" font-weight="500" text-anchor="start" fill="#f6f7ff">Unclassified</text>
-<text x="331" y="170" font-size="14" font-weight="600" text-anchor="end" fill="#f3f4ff">2</text>
-<text x="406" y="170" font-size="14" font-weight="500" text-anchor="end" fill="#b2bbd2">5.9%</text>
-<rect x="385" y="54" width="10" height="16" rx="2" fill="#ff9a7a"/>
+<text x="43" y="170" font-size="14" font-weight="500" text-anchor="start" fill="#f6f7ff">Python</text>
+<text x="331" y="170" font-size="14" font-weight="600" text-anchor="end" fill="#f3f4ff">1</text>
+<text x="406" y="170" font-size="14" font-weight="500" text-anchor="end" fill="#b2bbd2">2.9%</text>
+<rect x="374" y="54" width="9" height="16" rx="2" fill="#ff9a7a"/>
 <rect x="22" y="184" width="10" height="10" rx="2" fill="#ff9a7a"/>
 <text x="43" y="194" font-size="14" font-weight="500" text-anchor="start" fill="#f6f7ff">TypeScript</text>
 <text x="331" y="194" font-size="14" font-weight="600" text-anchor="end" fill="#f3f4ff">1</text>
 <text x="406" y="194" font-size="14" font-weight="500" text-anchor="end" fill="#b2bbd2">2.9%</text>
-<rect x="397" y="54" width="9" height="16" rx="2" fill="#8791a6"/>
+<rect x="385" y="54" width="21" height="16" rx="2" fill="#8791a6"/>
 <rect x="22" y="208" width="10" height="10" rx="2" fill="#8791a6"/>
-<text x="43" y="218" font-size="14" font-weight="500" text-anchor="start" fill="#f6f7ff">Yacc</text>
-<text x="331" y="218" font-size="14" font-weight="600" text-anchor="end" fill="#f3f4ff">1</text>
-<text x="406" y="218" font-size="14" font-weight="500" text-anchor="end" fill="#b2bbd2">2.9%</text>
+<text x="43" y="218" font-size="14" font-weight="500" text-anchor="start" fill="#f6f7ff">Other</text>
+<text x="331" y="218" font-size="14" font-weight="600" text-anchor="end" fill="#f3f4ff">2</text>
+<text x="406" y="218" font-size="14" font-weight="500" text-anchor="end" fill="#b2bbd2">5.9%</text>
 <text x="22" y="246" font-size="12" font-weight="500" text-anchor="start" fill="#b2bbd2">Public repositories · One primary language per repo</text>
 </g>
 </svg>
