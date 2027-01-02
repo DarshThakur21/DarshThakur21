@@ -3,11 +3,11 @@
 
 <img align="right" width="28%" src="https://darshthakur21.github.io/assets/workstation.png" alt="A pixel cat sleeping on my computer">
 
-I build **Java services** and **React Native apps**. I like working on problems that show up when a connection drops, a request arrives twice, or a service fails.
+I build AI agents in Python, train vision models to recognize hand signs, and connect React Native apps to Java microservices.
 
-- At work, I migrated seven modules from Java 8 to Java 17.
-- I built a Spring AI assistant that cut employee history lookups from minutes to seconds.
-- At home, I use old Android phones to host files and run local AI models.
+- In **Personal Agentz**, I use LangGraph to pause file operations for review and resume them after approval.
+- For **Sign2Speech**, I used transfer learning to train a 29-class hand sign classifier with TensorFlow and VGG16.
+- At **YASH Technologies**, I built a Spring AI assistant that cut employee history lookups from 2–4 minutes to seconds.
 
 <br clear="right">
 
@@ -29,11 +29,27 @@ I build **Java services** and **React Native apps**. I like working on problems 
 
 <table>
   <tr>
+    <td width="27%"><a href="https://darshthakur21.github.io/#personal-agentz"><img src="https://darshthakur21.github.io/assets/projects/agentz.png" alt="A desktop assistant and a phone showing a file approval prompt" width="240"></a></td>
+    <td>
+      <strong><a href="https://darshthakur21.github.io/#personal-agentz">Personal Agentz</a></strong> &nbsp;·&nbsp; <a href="https://github.com/Personal-Agentz/system-agentz">System agent</a> · <a href="https://github.com/Personal-Agentz/File-agentz">File agent</a><br>
+      I’m building an AI widget for PC and mobile. Its Python agents check system usage, find duplicate files and ask before moving them.<br>
+      <code>Python</code> <code>LangGraph</code> <code>LangChain</code> <code>LLM tool calling</code> <code>Human-in-the-loop</code> <code>Pydantic</code>
+    </td>
+  </tr>
+  <tr>
     <td width="27%"><a href="https://darshthakur21.github.io/#smart-upi"><img src="https://darshthakur21.github.io/assets/projects/upi.png" alt="A QR wallet on a phone between two rupee coins" width="240"></a></td>
     <td>
       <strong><a href="https://darshthakur21.github.io/#smart-upi">Smart UPI</a></strong> &nbsp;·&nbsp; <a href="https://github.com/DarshThakur21/-Upi-wallet-Mobile-App">Mobile app</a> · <a href="https://github.com/Smart-upi-system">Backend services</a><br>
-      A mobile wallet that lets you pay by QR code while offline and settles the payment when you reconnect.<br>
-      <code>React Native</code> <code>Spring Boot</code> <code>Kafka</code> <code>PostgreSQL</code>
+      A QR wallet backed by seven Spring Boot microservices. You can pay offline and settle the transfer when you reconnect.<br>
+      <code>React Native</code> <code>Spring Boot</code> <code>Microservices</code> <code>Kafka</code> <code>PostgreSQL</code> <code>gRPC</code> <code>Saga orchestration</code> <code>Idempotency</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="27%"><a href="https://darshthakur21.github.io/#sign2speech"><img src="https://darshthakur21.github.io/assets/projects/sign2speech.png" alt="A hand sign in a camera frame beside a speech waveform" width="240"></a></td>
+    <td>
+      <strong><a href="https://darshthakur21.github.io/#sign2speech">Sign2Speech</a></strong> &nbsp;·&nbsp; <a href="https://github.com/DarshThakur21/Sign2speech-">Model notebooks</a><br>
+      A webcam prototype that recognizes individual hand signs, combines them into text and reads it aloud.<br>
+      <code>Python</code> <code>TensorFlow</code> <code>OpenCV</code> <code>VGG16</code> <code>Transfer learning</code> <code>Text-to-speech</code>
     </td>
   </tr>
   <tr>
@@ -41,7 +57,7 @@ I build **Java services** and **React Native apps**. I like working on problems 
     <td>
       <strong><a href="https://darshthakur21.github.io/#watchlog">Watchlog</a></strong> &nbsp;·&nbsp; <a href="https://github.com/DarshThakur21/watchlog">Backend</a> · <a href="https://github.com/DarshThakur21/watchlog-frontend">Dashboard</a> · <a href="https://github.com/DarshThakur21/watchlog-appender-maven-dependecy">Logback appender</a><br>
       A log search and monitoring platform that puts service errors, health checks and resource usage in one dashboard.<br>
-      <code>Java</code> <code>Kafka</code> <code>Elasticsearch</code> <code>React</code>
+      <code>Java</code> <code>Kafka</code> <code>Elasticsearch</code> <code>React</code> <code>Logback</code> <code>Checkpointed replay</code> <code>Time-series metrics</code>
     </td>
   </tr>
   <tr>
@@ -49,7 +65,7 @@ I build **Java services** and **React Native apps**. I like working on problems 
     <td>
       <strong><a href="https://darshthakur21.github.io/#projectport">ProjectPort</a></strong><br>
       An AI assistant that answers questions about my work and cites the résumé page or project document behind each answer.<br>
-      <code>Python</code> <code>FastAPI</code> <code>Chroma</code> <code>Groq</code>
+      <code>Python</code> <code>FastAPI</code> <code>Chroma</code> <code>Groq</code> <code>RAG</code> <code>MiniLM embeddings</code> <code>Vector search</code>
     </td>
   </tr>
   <tr>
@@ -57,7 +73,7 @@ I build **Java services** and **React Native apps**. I like working on problems 
     <td>
       <strong><a href="https://darshthakur21.github.io/#android-home-lab">Android Home Lab</a></strong><br>
       A home server built from spare Android phones, with shared storage, local AI and a single web dashboard.<br>
-      <code>Android</code> <code>Termux</code> <code>WebDAV</code> <code>Python</code>
+      <code>Android</code> <code>Termux</code> <code>WebDAV</code> <code>Python</code> <code>Nginx reverse proxy</code> <code>Local LLM inference</code>
     </td>
   </tr>
 </table>
