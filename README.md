@@ -3,11 +3,11 @@
 
 <img align="right" width="28%" src="https://darshthakur21.github.io/assets/workstation.png" alt="A pixel cat sleeping on my computer">
 
-I build AI agents in Python, train vision models to recognize hand signs, and connect React Native apps to Java microservices.
+I build **Java services**, **React Native apps**, and **AI agents in Python**. I like working on problems that show up when a connection drops, a request arrives twice, or a service fails.
 
-- In **Personal Agentz**, I use LangGraph to pause file operations for review and resume them after approval.
-- For **Sign2Speech**, I used transfer learning to train a 29-class hand sign classifier with TensorFlow and VGG16.
-- At **YASH Technologies**, I built a Spring AI assistant that cut employee history lookups from 2–4 minutes to seconds.
+- At work, I migrated seven modules from Java 8 to Java 17.
+- I built a Spring AI assistant that cut employee history lookups from minutes to seconds.
+- At home, I use old Android phones to host files and run local AI models.
 
 <br clear="right">
 
